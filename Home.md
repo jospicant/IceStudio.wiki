@@ -1,10 +1,10 @@
 
 ***
 
-# FPGAs con Icestudio usando Hardware libre ( FPGA Wars )
+# FPGAs con Icestudio ( FPGA Wars )
 
 * ### PWM
-  * Introducción.
+  * ### Introducción.
 
     Básicamente una señal PWM se puede generar empleando un CONTADOR, un COMPARADOR, un "PUNTO DE CORTE" y una "FRECUENCIA DE RELOJ", la frecuencia de reloj del contador nos marcará el periodo que tendrá la señal PWM (a mayor frecuencia de reloj menor será el periodo de la señal PWM ).
     Se establecerá un valor como "Punto de Corte" a partir del cual si:
