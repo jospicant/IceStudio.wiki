@@ -3,6 +3,7 @@
 
 # FPGAs con Icestudio ( FPGA Wars )
 
+
 * ### PWM
   * ### Introducción.
 
@@ -21,7 +22,6 @@
 
 
   * bloque básico
-
 
 
 
