@@ -17,3 +17,8 @@ Podemos ver la explicación anterior en el siguiente dibujo:
 
 ### bloque básico
 
+En la siguiente imagen se muestra el ejemplo básico de un PWM:
+
+
+
+
