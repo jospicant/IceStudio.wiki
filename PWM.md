@@ -19,7 +19,7 @@ Podemos ver la explicación anterior en el siguiente dibujo:
 
 En la siguiente imagen se muestra el ejemplo básico de un PWM:
 
-![](https://github.com/jospicant/IceStudio/blob/master/Wiki/PWM/PWM%20Basico%2000.png)
+![PWM básico](https://github.com/jospicant/IceStudio/blob/master/Wiki/PWM/PWM%20Basico.png)
 
 
 
