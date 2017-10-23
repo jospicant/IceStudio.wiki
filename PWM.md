@@ -12,5 +12,6 @@ Variando el "Punto de Corte" estaremos modificando el "Dutty" (que proporción d
 
 Podemos ver la explicación anterior en el siguiente dibujo:
 
+
 ### bloque básico
 
