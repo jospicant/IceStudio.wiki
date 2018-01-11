@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Prueba
 *Unidad ALU*
 
