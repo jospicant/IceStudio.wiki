@@ -1,4 +1,4 @@
-##Uso de editor Handroor
+## Uso de editor Haroopad
 
 **Esto es un texto reforzado**
 
