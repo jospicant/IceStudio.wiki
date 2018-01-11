@@ -5,7 +5,7 @@
 
 ![alu](./imagenes/ALU.png)                              <!-- sin espacio -->
 
-<center>/imagenes/ALU.png</center>             <!-- Centrado -->
+<center><img src="./imagenes/ALU.png"/></center>             <!-- Centrado -->
 
 <center><img src="./imagenes/ALU.png" width=30% Height=30%/></center>  <!-- Centrado y con tamaño -->
 
