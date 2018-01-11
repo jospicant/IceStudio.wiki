@@ -3,9 +3,9 @@
 
 <!-- Tratamiento de imágenes -->
 
-![alu](./imagenes/ALU.png)                             
+![alu](./imagenes/ALU.png)                            
 
-<center><img src="./imagenes/ALU.png" width=30% Height=30%/></center>  
+<center><img src="./imagenes/ALU.png"/></center>       
 
 > Esto es una cita en bloque
 
