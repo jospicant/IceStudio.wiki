@@ -22,8 +22,8 @@ con el cual estamos provando
 la escritura de párrafos tal cual.
 
 > Esto es una cita compuesta por un único párrafo
-> sdklffdlf
-> sdfsdfsdfsdf
+> Esta es otra cita en otro párrafo
+
 
 
 
