@@ -16,9 +16,15 @@ frase con palabra en *cursiva* y en **negrita**
 vamos hacia el horizonte,  
 y volvemos hacia atrás  
 
-Este es otro parrafo
+<!-- Si no uso  doble espacio al final no se mostrará el salto de línea -->
+Este es otro parrafo  
 con el cual estamos provando
 la escritura de párrafos tal cual.
+
+> Esto es una cita compuesta por un único párrafo
+> sdklffdlf
+> sdfsdfsdfsdf
+
 
 
 
