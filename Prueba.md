@@ -21,8 +21,12 @@ Este es otro parrafo
 con el cual estamos provando
 la escritura de párrafos tal cual.
 
-> Esto es una cita compuesta por un único párrafo
-> Esta es otra cita en otro párrafo
+> Esto es una cita compuesta por un único párrafo  
+> Esto es otra cita compuesta por otro párrafo distinto  
+> Tercer párrafo  
+
+
+
 
 
 
