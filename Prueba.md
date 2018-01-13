@@ -1,5 +1,4 @@
 <!-- Encabezados -->
-
 # H1
 ## H2
 ### H3
@@ -13,7 +12,7 @@ frase con palabra en *cursiva* y en **negrita**
 
 <!-- párrafo y salto de línea -->
 
-vamos hacia el horizonte,  
+vamos hacia el horizonte,    
 y volvemos hacia atrás  
 
 <!-- Si no uso  doble espacio al final no se mostrará el salto de línea -->
@@ -24,6 +23,13 @@ la escritura de párrafos tal cual.
 > Esto es una cita compuesta por un único párrafo  
 > Esto es otra cita compuesta por otro párrafo distinto  
 > Tercer párrafo  
+> Cuarto párrafo de una cita
+> 5º párrafo  
+
+
+
+
+
 
 
 
