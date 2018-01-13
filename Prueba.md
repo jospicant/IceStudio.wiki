@@ -1,4 +1,5 @@
 <!-- Encabezados -->
+
 # H1
 ## H2
 ### H3
@@ -20,14 +21,11 @@ Este es otro parrafo
 con el cual estamos provando
 la escritura de párrafos tal cual.
 
-> Esto es una cita compuesta por un único párrafo  
+> "Esto es una cita compuesta por un único párrafo  
 > Esto es otra cita compuesta por otro párrafo distinto  
 > Tercer párrafo  
 > Cuarto párrafo de una cita
-> 5º párrafo  
-
-
-
+> 5º párrafo"  
 
 
 
