@@ -4,17 +4,40 @@ El complemento de un número en el mundo digital se usa para **simplificar las o
 - Complemento *"radix"*: complemento "*r's*" (Para binario base 2 --> *"2's"* )
 - Complemento de *"radix disminuido"*: complemento *"(r-1)"* (Para binario base 2 -->*"1's"*)
 
-### Complemento *"Radix disminuido"** 
+### Complemento *"Radix disminuido"* 
 
 Dado un número de **base N** que tiene **n dígitos**, el complemento **(r-1)'s** del número N se define como:  
 ```language
- **(r-1)'s = (r^n - 1)- N**
+ Por definición:
+ (r-1)'s = (r^n - 1)- N
 ```
 ```language
-para un número decimal N con base 10 --> r-1=9  
-9's = (10^n-1)-N
-10^n = 1+ n ceros  --> 10^5 = 100000
+Número decimal (base 10):
 
+9's = (10^n-1)-N
+r=10
+r-1=9  
+10^n = 1+ n ceros  --> 10^5 = 100000
+(10^n - 1) es un número formado por n 9's --> (10^5 - 1) = 99999
+
+Ejemplo: 
+
+El complemento 9's de 546700 es 999999-546700 = 453299 se puede decir que es lo que falta al número  546700 para llegar a 1000000
+```
+```language
+Número binario (base 2):
+
+1's = (10^n-1)- N
+r=2
+r-1 = 1
+2^n = 1+ n ceros  --> 2^3 = 1000
+(2^n-1) es un número binario formado por n 1's --> 10^3 -1 = 0111
+ Por lo que el complemento a 1 de un número binario se obtiene de restar 1 a cada uno de los dígitos ( 1-0 = 1 y 1-1 = 0 ).
+ Se puede obtener simplemente cambiando los 1's por 0's y los 0's por 1's.
+ 
+ Ejemplo:
+  El complemento a 1 del número binario 1011000 es 0100111
+ 
 ```
 
 
