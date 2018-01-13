@@ -1,17 +1,24 @@
-# Prueba
-*Unidad ALU*
+<!-- Encabezados -->
 
-<!-- Tratamiento de imágenes -->
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
 
-![alu](./imagenes/ALU.png)                            
+<!--Cursiva y negrita -->
 
-<img src="./imagenes/ALU.png"/>       
+frase con palabra en *cursiva* y en **negrita**
 
-<img src="./imagenes/ALU.png" width=30% Height=30%/>
+<!-- párrafo y salto de línea -->
 
-> Esto es una cita en bloque
+vamos hacia el horizonte,  
+y volvemos hacia atrás  
 
-> continua con el bloque
+Este es otro parrafo
+con el cual estamos provando
+la escritura de párrafos tal cual.
 
-* * *
-**Hemos cambiado de página**
+
+
