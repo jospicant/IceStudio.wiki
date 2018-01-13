@@ -48,6 +48,29 @@ El complemento a 15's de un número hexadecimale será --> F - cada uno de los n
 
 El **complemento r's** de un número **N** con **n dígitos** se define como:  
 ```
- r's = r^n - N   para N distinto de 0.
+ r's = r^n - N = [(r^n - 1)- N]+ 1 = (r-1)'s +1  para N distinto de 0.
+ por lo cual  podemos decir:
+ 
+ El complemento r's = el complemento (r-1)'s + 1
 ```
+```
+ Ejemplo para el número decimal 546700:
+ 
+ 9's = 999999 - 546700 = 453299
+ 10's = 453299 + 1 = 453300
+ 
+```
+```
+Ejemplo para un número  binario  1101100:
+
+1's = 0010011
+2's = 0010011
+      +     1
+      -------
+      0010100
+```
+
+*El complemento del complemento nos devolverá al número original*
+
+### Resta usando Complementos
 
