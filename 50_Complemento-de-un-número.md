@@ -138,26 +138,27 @@ N-M =>  N + complemento a 2 de M = 010 (2) + 100 (4) = 110 (6)
 
 En la siguiente figura se muestra el módulo realizado para calcular el Ca1 de un número binario de 8 bits:  
 
-![Ca1 binario 8 bits](./imagenes/Ca1 module.jpg)  
+![Ca1 binario 8 bits](./imagenes/Ca1 8bits.jpg)  
 
 Mostramos aquí un ejemplo usando dicho módulo de Ca1:
 
-![Ejemplo Ca1](./imagenes/Ca1 Example01.jpg) 
+![Ejemplo Ca1](./imagenes/Ex Ca1.jpg)  
 
 ## Módulo Ca2 en IceStudio
 
 Igualmente se crea un módulo para realizar el Ca2 ( Ca2 = Ca1+1 ) de un número binario de 8 bits:
 
-![Ca2 Module](./imagenes/Ca2 Module.jpg)  
+![Ca2 Module](./imagenes/Ca2_8bits.jpg)  
 
 Mostramos un ejemplo de dicho módulo:  
 
-![Ejemplo Ca2](./imagenes/Ca2 Example01.jpg)  
+![Ejemplo Ca2](./imagenes/Ex Ca2_01.jpg)  
 
 Podemos encontrar los diferentes módulos realizados para IceStudio en:  
 
-[Modulos Maths](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Math/Math%20Modules)
-[Ejemplos Maths](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Math/Math%20Examples)
+[Modulos Maths](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Math/Math%20Modules)  
+[Ejemplos Maths](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Math/Math%20Examples)  
+
 
 
 
