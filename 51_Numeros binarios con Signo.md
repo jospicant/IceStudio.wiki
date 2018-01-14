@@ -1,7 +1,7 @@
 # Números Binarios con signo
 
-para poder interpretar si un número es positivo o negativo, se debe conocer con anticipación el tipo de  
-representación que se está usando.
+Para poder interpretar si un número es positivo o negativo, se debe conocer con anticipación  
+el tipo de representación que se está usando.  
 Podemos tener varias formas de representar números con signo:  
 
 1. Convención **"Signo-Magnitud"**. El número tiene una magnitud y el signo es representado con un  
@@ -31,7 +31,9 @@ las magnitudes para saber después de realizar la resta que signo predominaría.
 Usando representación de los números negativos en modo Ca2 no se necesita comparar y las operaciones de  
 suma resultan correctas con el signo incluido.  
 ```
-Para sumar dos números en caso de haber uno negativo, se debe calcular su Ca2 y luego realizar la suma. En caso de que el resultado sea negativo, este estará en expresado en Ca2.
+Para sumar dos números en caso de haber uno negativo, se debe calcular su Ca2 y  
+luego realizar la suma. En caso de que el resultado sea negativo, este estará  
+expresado en Ca2.
 ```
 
 
