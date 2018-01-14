@@ -74,3 +74,22 @@ Ejemplo para un número  binario  1101100:
 
 ### Resta usando Complementos
 
+La resta de dos números en `base r` de `n dígitos` sin signo `M-N` puede realizarse como:  
+
+1.  M + el complemento r's =  M + (r^n -N) = M-N + r^n 
+2.  Si `M >= N`  la suma producirá  M-N  y un acarreo r^n por lo que restando r^n obtendremos la resta M-N
+3.  Si `M < N`  la suma no produce acarreo y sera igual a `r^n -(N-M)` que por definición es el  
+ complemento r's de (N-M). Por lo que para calcular la resta, del resultado de la suma calcularemos  
+ el complemento r y cambiaremos de signo.
+
+```
+ Ejemplo 72532-3250 (números decimales) (M > N):
+ 72532-3250= 72532+ complemento a 10 de 3250 ( 99999-3250+1 = 96750) - 10^5 = 169282 - 100000 = 69282
+ 
+ Ejemplo 3250-72532 (M < N):
+ M-N = - complemento a 10 de (M + Complemento a 10 de 72532)
+ Complemento a 10 de 72532 = 99999-72532+1 = 27468
+ M + Complemento a 10 de 72532 = 30718
+ M-N = - Complemento a 10 de 30718 (99999-30718+1 = 69282 ) = -69282
+```
+
