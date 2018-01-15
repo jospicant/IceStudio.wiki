@@ -26,10 +26,34 @@ Si usásemos *"Signo-Magnitud"* en caso de ser un número positivo y otro negati
 
 Usando representación de los números negativos en modo Ca2 no se necesita comparar y las operaciones de suma resultan correctas con el signo incluido.  
 ```
-Para sumar dos números en caso de haber uno negativo, se debe calcular su Ca2  
-y luego realizar la suma. En caso de que el resultado sea negativo, este estará  
-expresado en Ca2.
+Para sumar dos números en caso de haber uno negativo, se debe calcular el Ca2  
+del número negativo y luego realizar la suma. En caso de que el resultado sea  
+negativo, este estará expresado en Ca2.
+```  
 ```
+Ejemplos:
+
+     +3  00000011   
+     -3  11111101   ( Ca2 de 3 )
+     --------------
+      0  00000000   Cualquier acarreo del bit de signo es descartado
+
+     +4  00000100
+     -6  11111010   ( Ca2 de 6 )
+     ------------
+     -2  11111110  en Ca2 --> 00000001 + 1 = 00000010 ( 2 )
+     
+     -4 11111100   ( Ca2 de 4 )
+     -6 11111010   ( Ca2 de 6 )
+     -----------
+    -10 11110110   ( Ca2 de 10)
+    
+```  
+
+
+
+
+
 
 
 
