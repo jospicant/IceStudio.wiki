@@ -4,8 +4,7 @@ Para poder interpretar si un número es positivo o negativo, se debe conocer con
 el tipo de representación que se está usando.  
 Podemos tener varias formas de representar números con signo:  
 
-1. Convención **"Signo-Magnitud"**. El número tiene una magnitud y el signo es representado con un  
-0 (+)  o un 1 (-) en el bit más significativo ( a la izquierda).
+1. Convención **"Signo-Magnitud"**. El número tiene una magnitud y el signo es representado con un 0 (+)  o un 1 (-) en el bit más significativo ( a la izquierda).
 2. Convención del **"Signo por Complemento (Complemento a 1 o Complemento a 2)"** donde se  
 representan los números negativos con el complemento del número positivo.  
 
