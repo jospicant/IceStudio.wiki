@@ -8,9 +8,10 @@ Podemos tener varias formas de representar números con signo:
 2. Convención del **"Signo por Complemento (Complemento a 1 o Complemento a 2)"** donde se representan los números negativos con el complemento del número positivo.  
 
 ```
-Ejemplo, para representar el -11 con 8 bits se puede hacer siguiendo las distintas convenciones:  
+Ejemplo, para representar el -11 con 8 bits se puede hacer siguiendo las distintas  
+convenciones:
                            11 en binario es (00001011)
-     - Signo-Magnitud =>                     10001011  
+     - Signo-Magnitud =>                     10001011
      - Signo con Complemento a 1 =>          11110100
      - Signo con Complemento a 2 =>          11110101
 
@@ -25,7 +26,9 @@ Si usásemos *"Signo-Magnitud"* en caso de ser un número positivo y otro negati
 
 Usando representación de los números negativos en modo Ca2 no se necesita comparar y las operaciones de suma resultan correctas con el signo incluido.  
 ```
-Para sumar dos números en caso de haber uno negativo, se debe calcular su Ca2 y luego realizar la suma. En caso de que el resultado sea negativo, este estará expresado en Ca2.
+Para sumar dos números en caso de haber uno negativo, se debe calcular su Ca2  
+y luego realizar la suma. En caso de que el resultado sea negativo, este estará  
+expresado en Ca2.
 ```
 
 
