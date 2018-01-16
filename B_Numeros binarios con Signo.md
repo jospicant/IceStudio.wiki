@@ -85,7 +85,7 @@ tipo de dato introducido y se introduce un número negativo como -8,este lo trat
 En la siguiente figura mostramos el bloque realizado para introducir un valor
 constante:
 
-!["Módulo Constante de 8 bits"](./imagenes/const_8bits.jpg)
+!["Módulo Constante de 8 bits"](./imagenes/Const_8bits.jpg)
 
 Aquí vemos un ejemplo de su uso introduciendo el valor decimal -8:
 
