@@ -49,6 +49,8 @@ Ejemplos:
     -10 11110110   ( Ca2 de 10)
     
 ```  
+Es importante para obtener un resultado correcto, asegurarse, que el número de bits sean suficientes ya que si sumamos 2 números de *"n bits"* y el resultado de la operación es un número de *"n+1"* bits estaremos produciendo un *"overflow"* obteniendo un resultado incorrecto.
+
 
 
 
