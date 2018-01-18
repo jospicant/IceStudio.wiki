@@ -1,7 +1,7 @@
 ## CÓDIGOS BINARIOS.
 
 Un número binario de n-bits puede tener 2^n posibles representaciones pero se pueden crear códigos binarios que tienen un significado concreto y que no tienen porqué emplear todas las representaciones posibles que hay en un número de n-bits.
-Podemos encontrar códigos binarios como:ç
+Podemos encontrar códigos binarios como:
 
 ### BCD-Código Binario Decimal
 
@@ -34,8 +34,8 @@ Si queremos sumar  236 + 194 = 430
 + (194) 0001     1001     0100
 ------------------------------
      (3)0011 (12)1100 (10)1010
-    +         (6)0110  (6)0110
-           1        1        
+    +         (6)0110  (6)0110  (Sumo 6 a todos aquellos que exceden de 9)
+           1        1           (El acarreo lo llevo al número siguiente)
      -------------------------
         0100     0011    0000 -->  4 (0100) 3 (0011) 0 (0000)
 ```
