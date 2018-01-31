@@ -75,3 +75,6 @@ Por supuesto un ordenador tratará en BCD
                
 ```
 Para el caso de querer realizar restas se calcula el complemento a 10 (decimal)del substraendo y este es el que se suma al Minuendo ( teniendo en cuenta que los números negativos ya se expresan también en Complemento a 10 (decimal)). Los ordenadores tienen hardware especial para realizar claculos directamente con números en BCD.
+
+Unidades Aritmético lógicas "ALU's" que trabajan con nñumeros en BCD necesitan más hardware y no gozan de mejor velocidad que las ALUs convencionales en código binario.
+
