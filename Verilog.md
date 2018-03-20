@@ -59,18 +59,41 @@ Una vez guardado el módulo se podrá usar en otro proyecto añadiendo el módul
 
 Si hacemos doble click sobre el módulo creado se nos mostrará el código del módulo.
 
-B. Una segunda forma de usar el código verilog, es directamente insertar el código empleando la directiva "include" añadiendo una  primera línea a la caja de código de la siguiente forma:
+<b>B. Una segunda forma de usar el código verilog, es directamente insertar el código empleando la directiva "include" añadiendo una  primera línea a la caja de código de la siguiente forma:</b>
 
 // @include nombreFicheroVerilog.v
 
 de esta forma se añade el código del fichero verilog y puede crearse una instancia del módulo dentro de la caja de código.
 
+Podríamos por ejemplo crear un bloque de código usando el módulo verilog creado anteriormente ( module Ejemplo1 ) y que podríamos haber salvado en un fichero llamado ejem00.v de la forma:
+
+```
+ejem00.v
+
+module Ejemplo1(A,B,C,D,E);
+ output D,E;
+ input  A,B,C;
+ wire   w1;
+
+ and    G1(w1,A,B);
+ not    G2(E,C);
+ or     G3(D,w1,E);
+endmodule
+
+```
+
+para ello creamos un bloque de código donde usamos la directiva include para referenciamos al fichero verilog  ejem00.v que estará en el mismo directorio que nuestro fichero de icestudio *.ice que llamaremos por ejemplo ejem00.ice
 
 
+![directica include](./imagenes/ejem00.png)
 
+donde creamos una instancia del módulo "Ejemplo1" llamado "Ex00" asociando las entradas,salidas del módulo "Ejemplo1" con las del módulo creado en nuestra caja de código.De esta forma, en este ejemplo podemos ver que las entradas a,b,c se corresponderán con las entradas A,B y C del módulo "Ejemplo1"  y las salidas o1,o2 se corresponderán con las salidas del módulo "Ejemplo1" creado en el fichero de verilog "ejem00.v".
 
+Visto esto, podemos resumir que podemos crear módulos propios desde el propio icestudio creando cajas de código o aprovechar ficheros de verilog *.v ya creados para incluirlos en las cajas de código de icestudio usando la directiva  "//@include *.v" .
 
+Podemos obtener los ficheros de ejemplo en el siguiente link:
 
+[ejem00.v ejem00.ice]()
 
 
 
