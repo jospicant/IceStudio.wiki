@@ -14,7 +14,7 @@ El ejemplo es el siguiente:
 
 
 
-[Download Ejem00.ice](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Curso%20Verilog/Export_To_Verilog/Ejem00)
+[Download Ejem00](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Curso%20Verilog/Export_To_Verilog/Ejem00)
 
 
 
@@ -43,7 +43,51 @@ Podemos mostrarlo también con el siguiente dibujo:
 
 Donde también podemos observar un poco más las los nombres de las señales/cables que crea para el módulo principal "main" que contiene nuestro "módulo"realizado en IceStudio.
 
-Una vez visto con un ejemplo sencillo con un único módulo realizado en IceStudio vamos a ver como exporta con un ejemplo de IceStudio que contenga varios módulos ( bloques de código .
+Una vez visto con un ejemplo sencillo con un único módulo realizado en IceStudio vamos a ver como exporta con un ejemplo de IceStudio que contenga varios módulos ( bloques de código ).
+
+Dado el siguiente ejemplo "Ejem01.ice" realizado en IceStudio:
+
+![Ejem01.ice](./imagenes/Export_To_Verilog/Ejem01.jpg)
+
+[Download Ejem01](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Curso%20Verilog/Export_To_Verilog/Ejem01)
+
+
+Tras la exportación a Verilog tenemos el siguiente código Verilog:
+
+![04.jpg Ejem01.v](./imagenes/Export_To_Verilog/04.jpg)
+
+Nos encontramos con un modulo "main" que contendrá tantas señales de entrada/salida como se necesiten para conectar todos los bloques que contenga. Igualmente creará todos los cables necesarios para realizar las interconexiones de todos los bloques y creará las instancias a todos los bloques que contenga asociando los cableados que correspondan.
+
+En nuestro ejemplo hay tres bloques ( AND,OR,NOT ) sobre los cuales la exportación ha creado también un módulo TOP que incluye nuestro bloque/módulo (AND,OR,NOT)propiamente dicho.Podemos verlo en las siguientes figuras.
+
+![05_AND.jpg Ejem01.v](./imagenes/Export_To_Verilog/05_AND.jpg)
+
+![06_OR.jpg Ejem01.v](./imagenes/Export_To_Verilog/06_OR.jpg)
+
+![07_NOT.jpg Ejem01.v](./imagenes/Export_To_Verilog/07_NOT.jpg)
+
+Un esquema de como ha organizado toda la exportación la podemos ver las siguientes dos figuras:
+
+
+![Ejem01_A.svg](./imagenes/Export_To_Verilog/Ejem01_A.svg)
+
+---
+
+![Ejem01.png](./imagenes/Export_To_Verilog/Ejem01.png)
+
+Aquí podemos ver que el módulo "main" contiene tres bloques que están unidos entre ellos por cables ( tipo wire ) y que por ejemplo el bloque AND lo ha llamado "v6a98ff" que es del tipo "vb8ea79" ( Módulo superior del módulo AND propiamente dicho). El bloque AND está formado a su vez por un módulo superior "vb8ea79" que contiene al bloque AND propiamente dicho "vb8ea79_vf4938a" como podemos ver en la siguiente figura:
+
+
+![ejem01_AND.svg](./imagenes/Export_To_Verilog/ejem01_AND.svg)
+
+donde "vb8ea79_vf4938a" es un puerta AND simplemente:
+
+![AND01.svg](./imagenes/Export_To_Verilog/AND01.svg)
+
+Se puede observar el mismo funcionamiento para la puerta OR y la puerta NOT, podemos ver que el proceso de exportación es un tanto laborioso y si el proyecto crece mucho (un bloque formado por muchos sub-bloques) puede ser una tanto laborioso hacer el seguimiento de toda la estructura creada.
+
+Por otra parte, si se entiende, puede ser relativamente fácil llegar a nuestro bloque de inicio (Bottom) que en alguna ocasión puede sernos útil para extraer el fichero verilog de nuestro bloque de  una forma más limpia y usarse para otros fines, siendo este extraido desde la herramienta IceStudio.
+
 
 
 
