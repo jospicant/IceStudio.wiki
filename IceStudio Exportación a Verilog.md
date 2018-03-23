@@ -69,7 +69,7 @@ En nuestro ejemplo hay tres bloques ( AND,OR,NOT ) sobre los cuales la exportaci
 Un esquema de como ha organizado toda la exportación la podemos ver las siguientes dos figuras:
 
 
-![Ejem01_A.svg](./imagenes/Export_To_Verilog/Ejem01_A.svg)
+![Ejem01_A.png](./imagenes/Export_To_Verilog/Ejem01_A.png)
 
 ---
 
@@ -78,11 +78,11 @@ Un esquema de como ha organizado toda la exportación la podemos ver las siguien
 Aquí podemos ver que el módulo "main" contiene tres bloques que están unidos entre ellos por cables ( tipo wire ) y que por ejemplo el bloque AND lo ha llamado "v6a98ff" que es del tipo "vb8ea79" ( Módulo superior del módulo AND propiamente dicho). El bloque AND está formado a su vez por un módulo superior "vb8ea79" que contiene al bloque AND propiamente dicho "vb8ea79_vf4938a" como podemos ver en la siguiente figura:
 
 
-![ejem01_AND.svg](./imagenes/Export_To_Verilog/ejem01_AND.svg)
+![ejem01_AND.png](./imagenes/Export_To_Verilog/ejem01_AND.png)
 
 donde "vb8ea79_vf4938a" es un puerta AND simplemente:
 
-![AND01.svg](./imagenes/Export_To_Verilog/AND01.svg)
+![AND01.png](./imagenes/Export_To_Verilog/AND01.png)
 
 Se puede observar el mismo funcionamiento para la puerta OR y la puerta NOT, podemos ver que el proceso de exportación es un tanto laborioso y si el proyecto crece mucho (un bloque formado por muchos sub-bloques) puede ser una tanto laborioso hacer el seguimiento de toda la estructura creada.
 
