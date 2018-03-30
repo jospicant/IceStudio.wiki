@@ -16,7 +16,7 @@ Para comprender un poco más la forma en la que exporta Icestudio un fichero *.i
 Ejecutando (desde línea de comandos por ejemplo "cmd" en windows ):
 (Si usas windows, se puede ir  a la línea de comandos dentro de la carpeta deseada, explorando hasta la carpeta deseada  y pulsando "Control+shift+botón derecho" sobre la carpeta deseada y seleccionar "Abrir ventana de comandos desde aquí")
 
-<b>yosys -p "show" Ejem01.v</b> o con alguna opción más
+<b>yosys -p "show" Ejem01.v</b> o con alguna opción más  
 <b>yosys -p "proc; opt; show" Ejem01.v</b>
 
 me crea un fichero:
@@ -55,4 +55,9 @@ Ejecutando:
 
 obtendremos un fichero *.svg muy adecuado que puede ser visualizado con <b>Inskcape</b> u otro similar.  
 [Inskcape](https://inkscape.org/es/)
+
+Aquí os podéis descargar los ficheros obtenidos del "Ejem01":  
+[Ejem01](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Curso%20Verilog/Yosys/Ejem01)
+
+
 
