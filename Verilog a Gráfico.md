@@ -10,8 +10,8 @@ Realizo la exportación a Verilog obteniendo:
 
 <b>Ejem01.v</b>
 
-para comprender un poco más la forma en la que exporta Icestudio un fichero *.ice a *.v se puede visitar el documento <b>IceStudio Exportación a Verilod</b> dentro del wiki.  
-[IceStudio Exportación a Verilog](../IceStudio Exportación a Verilog.md)
+Para comprender un poco más la forma en la que exporta Icestudio un fichero *.ice a *.v se puede visitar el documento <b>IceStudio Exportación a Verilod</b> dentro del wiki.  
+[IceStudio Exportación a Verilog](https://github.com/jospicant/IceStudio/wiki/IceStudio-Exportaci%C3%B3n-a-Verilog)
 
 Ejecutando (desde línea de comandos por ejemplo "cmd" en windows ):
 (Si usas windows, se puede ir  a la línea de comandos dentro de la carpeta deseada, explorando hasta la carpeta deseada  y pulsando "Control+shift+botón derecho" sobre la carpeta deseada y seleccionar "Abrir ventana de comandos desde aquí")
@@ -53,6 +53,6 @@ Ejecutando:
 
 <b>node TuPath...\bin\netlistsvg Ejem01.json -o Ejem01.svg</b>
 
-obtendremos un fichero *.svg muy adecuado que puede ser visualizado con <b>Inskcape</b> u otro similar  
+obtendremos un fichero *.svg muy adecuado que puede ser visualizado con <b>Inskcape</b> u otro similar.  
 [Inskcape](https://inkscape.org/es/)
 
