@@ -25,6 +25,16 @@ wire Cero;
 assign NoCero=|bus;
 assign Cero=~NoCero;
 ```
+## Multiplicar y dividir por potencias de 2
+Desplazar a la izquierda equivaldrá a multiplicar por 2,4,8,16...en función del número de deslizamientos a la izquierda se realicen del número.
+Igualmente desplazar un número hacia la derecha será equivalente a dividir por potencias de 2.
+
+```
+assign num = A << 2;  // Correr A dos veces hacia la izquierda equivale a  
+                      // multiplicar por 4 ( 2^2 )  
+assign num = A >> 3;  // Desplazar A 3 veces hacia la derecha equivale a dividir  
+                      // por 8 ( 2^3 ).
+```
 
 
 
