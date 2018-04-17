@@ -57,11 +57,11 @@ En Icestudio podríamos probarlo de la siguiente forma:
 ### Forma 1.  o = (Si x ) ? a: b -->  Si x  o=a  si no o = b
 Podemos crear un multiplexor 4:1 usando en la asignación el condicional ?  de la siguiente forma:
 
-![Mux 4 a 1 Usando Condicional ? ](./imagenes/NotasVerilog/Mux4To1Condicional.jpg)
+![Mux 4 a 1 Usando Condicional ? ](./imagenes/NotasVerilog/mux4To1Condicional.jpg)
 
 Usando "Yosys" podemos ver que se  sintetizarán tres multiplexores en cadena formando un decodificador con prioridad ( a > b > c > d  "a" mayor prioridad)
 
-![Sintesis Mux 4 a 1 Usando Condicional ? ](./imagenes/NotasVerilog/Mux4To1Condicional.svg)
+![Sintesis Mux 4 a 1 Usando Condicional ? ](./imagenes/NotasVerilog/mux4To1Condicional.svg)
 
 ###Forma 2. if-else
 
@@ -71,7 +71,7 @@ Podemos crear el multiplexor 4:1 igualmente mediante la extructura if-else usado
 
 La síntesis de este circuito será igual que la de la "Forma1" donde tendremos un decodificador de prioridad.
 
-![Sintesis Mux 4 a 1 Usando Condicional ? ](./imagenes/NotasVerilog/Mux4To1Condicional.svg)
+![Sintesis Mux 4 a 1 Usando Condicional ? ](./imagenes/NotasVerilog/mux4To1Condicional.svg)
 
 ###Forma 3.
 
