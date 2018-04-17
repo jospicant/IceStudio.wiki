@@ -1,0 +1,720 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:s="https://github.com/nturley/netlistsvg"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="454"
+   height="332"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="mux4to1Condicional.svg">
+  <metadata
+     id="metadata214">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs212" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1366"
+     inkscape:window-height="746"
+     id="namedview210"
+     showgrid="false"
+     inkscape:snap-text-baseline="true"
+     inkscape:zoom="1.4216867"
+     inkscape:cx="211.81162"
+     inkscape:cy="164.92354"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <style
+     id="style4">svg {
+    stroke:#000;
+    fill:none;
+  }
+  text {
+    fill:#000;
+    stroke:none;
+    font-size:10px;
+    font-weight: bold;
+    font-family: &quot;Courier New&quot;, monospace;
+  }
+  .nodelabel {
+    text-anchor: middle;
+  }
+  .inputPortLabel {
+    text-anchor: end;
+  }
+  .splitjoinBody {
+    fill:#000;
+  }
+</style>
+  <g
+     s:type="inputExt"
+     transform="translate(238,238)"
+     s:width="30"
+     s:height="20"
+     id="g6">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text8">a</text>
+    <s:alias
+       val="$_inputExt_" />
+    <path
+       d="M0,0 L0,20 L15,20 L30,10 L15,0 Z"
+       id="path10" />
+    <g
+       s:x="28"
+       s:y="10"
+       s:pid="Y"
+       id="g12" />
+  </g>
+  <g
+     s:type="inputExt"
+     transform="translate(163,156.5)"
+     s:width="30"
+     s:height="20"
+     id="g14">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text16">b</text>
+    <s:alias
+       val="$_inputExt_" />
+    <path
+       d="M0,0 L0,20 L15,20 L30,10 L15,0 Z"
+       id="path18" />
+    <g
+       s:x="28"
+       s:y="10"
+       s:pid="Y"
+       id="g20" />
+  </g>
+  <g
+     s:type="inputExt"
+     transform="translate(95,75)"
+     s:width="30"
+     s:height="20"
+     id="g22">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text24">c</text>
+    <s:alias
+       val="$_inputExt_" />
+    <path
+       d="M0,0 L0,20 L15,20 L30,10 L15,0 Z"
+       id="path26" />
+    <g
+       s:x="28"
+       s:y="10"
+       s:pid="Y"
+       id="g28" />
+  </g>
+  <g
+     s:type="inputExt"
+     transform="translate(95,16)"
+     s:width="30"
+     s:height="20"
+     id="g30">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text32">d</text>
+    <s:alias
+       val="$_inputExt_" />
+    <path
+       d="M0,0 L0,20 L15,20 L30,10 L15,0 Z"
+       id="path34" />
+    <g
+       s:x="28"
+       s:y="10"
+       s:pid="Y"
+       id="g36" />
+  </g>
+  <g
+     s:type="inputExt"
+     transform="translate(12,206.5)"
+     s:width="30"
+     s:height="20"
+     id="g38">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text40">Select</text>
+    <s:alias
+       val="$_inputExt_" />
+    <path
+       d="M0,0 L0,20 L15,20 L30,10 L15,0 Z"
+       id="path42" />
+    <g
+       s:x="28"
+       s:y="10"
+       s:pid="Y"
+       id="g44" />
+  </g>
+  <g
+     s:type="outputExt"
+     transform="translate(403,46)"
+     s:width="30"
+     s:height="20"
+     id="g46">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text48">out</text>
+    <s:alias
+       val="$_outputExt_" />
+    <path
+       d="M30,0 L30,20 L15,20 L0,10 L15,0 Z"
+       id="path50" />
+    <g
+       s:x="0"
+       s:y="10"
+       s:pid="A"
+       id="g52" />
+  </g>
+  <g
+     s:type="generic"
+     transform="translate(238,297)"
+     s:width="30"
+     s:height="40"
+     id="g54">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text56">$logic_not</text>
+    <rect
+       width="30"
+       height="20"
+       s:generic="body"
+       id="rect58" />
+    <g
+       transform="translate(0,10)"
+       s:x="0"
+       s:y="10"
+       s:pid="in0"
+       id="g60">
+      <text
+         x="-3"
+         y="-4"
+         class="inputPortLabel"
+         id="text62">A</text>
+    </g>
+    <g
+       transform="translate(30,10)"
+       s:x="30"
+       s:y="10"
+       s:pid="out0"
+       id="g64">
+      <text
+         x="5"
+         y="-4"
+         style="fill:#000; stroke:none"
+         id="text66">Y</text>
+    </g>
+  </g>
+  <g
+     s:type="eq"
+     transform="translate(165.66666666666666,211.5)"
+     s:width="25"
+     s:height="25"
+     id="g68">
+    <s:alias
+       val="$eq" />
+    <circle
+       r="12.5"
+       cx="12.5"
+       cy="12.5"
+       id="circle70" />
+    <line
+       x1="7.5"
+       x2="17.5"
+       y1="10"
+       y2="10"
+       id="line72" />
+    <line
+       x1="7.5"
+       x2="17.5"
+       y1="15"
+       y2="15"
+       id="line74" />
+    <g
+       s:x="3"
+       s:y="5"
+       s:pid="A"
+       id="g76" />
+    <g
+       s:x="3"
+       s:y="20"
+       s:pid="B"
+       id="g78" />
+    <g
+       s:x="25"
+       s:y="12.5"
+       s:pid="Y"
+       id="g80" />
+  </g>
+  <g
+     s:type="eq"
+     transform="translate(97.66666666666667,130)"
+     s:width="25"
+     s:height="25"
+     id="g82">
+    <s:alias
+       val="$eq" />
+    <circle
+       r="12.5"
+       cx="12.5"
+       cy="12.5"
+       id="circle84" />
+    <line
+       x1="7.5"
+       x2="17.5"
+       y1="10"
+       y2="10"
+       id="line86" />
+    <line
+       x1="7.5"
+       x2="17.5"
+       y1="15"
+       y2="15"
+       id="line88" />
+    <g
+       s:x="3"
+       s:y="5"
+       s:pid="A"
+       id="g90" />
+    <g
+       s:x="3"
+       s:y="20"
+       s:pid="B"
+       id="g92" />
+    <g
+       s:x="25"
+       s:y="12.5"
+       s:pid="Y"
+       id="g94" />
+  </g>
+  <g
+     s:type="mux"
+     transform="translate(167.33333333333334,16)"
+     s:width="20"
+     s:height="40"
+     id="g96">
+    <s:alias
+       val="$pmux" />
+    <s:alias
+       val="$mux" />
+    <s:alias
+       val="$_MUX_" />
+    <path
+       d="M0,0 L20,10 L20,30 L0,40 Z"
+       id="path98" />
+    <g
+       s:x="0"
+       s:y="10"
+       s:pid="A"
+       id="g100" />
+    <g
+       s:x="0"
+       s:y="30"
+       s:pid="B"
+       id="g102" />
+    <g
+       s:x="10"
+       s:y="35"
+       s:pid="S"
+       id="g104" />
+    <g
+       s:x="20"
+       s:y="20"
+       s:pid="Y"
+       id="g106" />
+  </g>
+  <g
+     s:type="mux"
+     transform="translate(254,26)"
+     s:width="20"
+     s:height="40"
+     id="g108">
+    <s:alias
+       val="$pmux" />
+    <s:alias
+       val="$mux" />
+    <s:alias
+       val="$_MUX_" />
+    <path
+       d="M0,0 L20,10 L20,30 L0,40 Z"
+       id="path110" />
+    <g
+       s:x="0"
+       s:y="10"
+       s:pid="A"
+       id="g112" />
+    <g
+       s:x="0"
+       s:y="30"
+       s:pid="B"
+       id="g114" />
+    <g
+       s:x="10"
+       s:y="35"
+       s:pid="S"
+       id="g116" />
+    <g
+       s:x="20"
+       s:y="20"
+       s:pid="Y"
+       id="g118" />
+  </g>
+  <g
+     s:type="mux"
+     transform="translate(348,36)"
+     s:width="20"
+     s:height="40"
+     id="g120">
+    <s:alias
+       val="$pmux" />
+    <s:alias
+       val="$mux" />
+    <s:alias
+       val="$_MUX_" />
+    <path
+       d="M0,0 L20,10 L20,30 L0,40 Z"
+       id="path122" />
+    <g
+       s:x="0"
+       s:y="10"
+       s:pid="A"
+       id="g124" />
+    <g
+       s:x="0"
+       s:y="30"
+       s:pid="B"
+       id="g126" />
+    <g
+       s:x="10"
+       s:y="35"
+       s:pid="S"
+       id="g128" />
+    <g
+       s:x="20"
+       s:y="20"
+       s:pid="Y"
+       id="g130" />
+  </g>
+  <g
+     s:type="constant"
+     transform="translate(95,227.5)"
+     s:width="30"
+     s:height="20"
+     id="g132">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text134">1</text>
+    <s:alias
+       val="$_constant_" />
+    <rect
+       width="30"
+       height="20"
+       id="rect136" />
+    <g
+       s:x="30"
+       s:y="10"
+       s:pid="Y"
+       id="g138" />
+  </g>
+  <g
+     s:type="constant"
+     transform="translate(12,140)"
+     s:width="30"
+     s:height="20"
+     id="g140">
+    <text
+       x="15"
+       y="-4"
+       class="nodelabel"
+       s:attribute="ref"
+       id="text142">10</text>
+    <s:alias
+       val="$_constant_" />
+    <rect
+       width="30"
+       height="20"
+       id="rect144" />
+    <g
+       s:x="30"
+       s:y="10"
+       s:pid="Y"
+       id="g146" />
+  </g>
+  <line
+     x1="368"
+     y1="56"
+     x2="403"
+     y2="56"
+     id="line148" />
+  <line
+     x1="40"
+     y1="216.5"
+     x2="70"
+     y2="216.5"
+     id="line150" />
+  <line
+     x1="70"
+     y1="216.5"
+     x2="70"
+     y2="307.5"
+     id="line152" />
+  <circle
+     cx="70"
+     cy="216.5"
+     r="2"
+     style="fill:#000"
+     id="circle154" />
+  <line
+     x1="70"
+     y1="307.5"
+     x2="238"
+     y2="307.5"
+     id="line156" />
+  <line
+     x1="40"
+     y1="216.5"
+     x2="168.66666666666666"
+     y2="216.5"
+     id="line158" />
+  <line
+     x1="40"
+     y1="216.5"
+     x2="70"
+     y2="216.5"
+     id="line160" />
+  <line
+     x1="70"
+     y1="216.5"
+     x2="70"
+     y2="135"
+     id="line162" />
+  <line
+     x1="70"
+     y1="135"
+     x2="100.66666666666667"
+     y2="135"
+     id="line164" />
+  <line
+     x1="125"
+     y1="237.5"
+     x2="138"
+     y2="237.5"
+     id="line166" />
+  <line
+     x1="138"
+     y1="237.5"
+     x2="138"
+     y2="231.5"
+     id="line168" />
+  <line
+     x1="138"
+     y1="231.5"
+     x2="168.66666666666666"
+     y2="231.5"
+     id="line170" />
+  <line
+     x1="42"
+     y1="150"
+     x2="100.66666666666667"
+     y2="150"
+     id="line172" />
+  <line
+     x1="123"
+     y1="26"
+     x2="167.33333333333334"
+     y2="26"
+     id="line174" />
+  <line
+     x1="123"
+     y1="85"
+     x2="138"
+     y2="85"
+     id="line176" />
+  <line
+     x1="138"
+     y1="85"
+     x2="138"
+     y2="46"
+     id="line178" />
+  <line
+     x1="138"
+     y1="46"
+     x2="167.33333333333334"
+     y2="46"
+     id="line180" />
+  <line
+     x1="122.66666666666667"
+     y1="142.5"
+     x2="177.33333333333334"
+     y2="142.5"
+     id="line182" />
+  <line
+     x1="177.33333333333334"
+     y1="142.5"
+     x2="177.33333333333334"
+     y2="51"
+     id="line184" />
+  <line
+     x1="187.33333333333334"
+     y1="36"
+     x2="254"
+     y2="36"
+     id="line186" />
+  <line
+     x1="191"
+     y1="166.5"
+     x2="206"
+     y2="166.5"
+     id="line188" />
+  <line
+     x1="206"
+     y1="166.5"
+     x2="206"
+     y2="56"
+     id="line190" />
+  <line
+     x1="206"
+     y1="56"
+     x2="254"
+     y2="56"
+     id="line192" />
+  <line
+     x1="190.66666666666666"
+     y1="224"
+     x2="264"
+     y2="224"
+     id="line194" />
+  <line
+     x1="264"
+     y1="224"
+     x2="264"
+     y2="61"
+     id="line196" />
+  <line
+     x1="274"
+     y1="46"
+     x2="348"
+     y2="46"
+     id="line198" />
+  <line
+     x1="266"
+     y1="248"
+     x2="323"
+     y2="248"
+     id="line200" />
+  <line
+     x1="323"
+     y1="248"
+     x2="323"
+     y2="66"
+     id="line202" />
+  <line
+     x1="323"
+     y1="66"
+     x2="348"
+     y2="66"
+     id="line204" />
+  <line
+     x1="269"
+     y1="307.5"
+     x2="358"
+     y2="307.5"
+     id="line206" />
+  <line
+     x1="358"
+     y1="307.5"
+     x2="358"
+     y2="71"
+     id="line208" />
+  <flowRoot
+     xml:space="preserve"
+     id="flowRoot4342"
+     style="font-style:normal;font-weight:normal;font-size:11.25px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     transform="translate(23.211864,12.661017)"><flowRegion
+       id="flowRegion4344"><rect
+         id="rect4346"
+         width="43.610168"
+         height="23.915255"
+         x="168.81355"
+         y="277.83899" /></flowRegion><flowPara
+       id="flowPara4348">00</flowPara></flowRoot>  <flowRoot
+     xml:space="preserve"
+     id="flowRoot4350"
+     style="font-style:normal;font-weight:normal;font-size:11.25px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"><flowRegion
+       id="flowRegion4352"><rect
+         id="rect4354"
+         width="22.508474"
+         height="11.957627"
+         x="137.16101"
+         y="198.35593" /></flowRegion><flowPara
+       id="flowPara4356">010</flowPara></flowRoot>  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:11.25px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     x="144.8983"
+     y="211.72034"
+     id="text4358"
+     sodipodi:linespacing="125%"><tspan
+       sodipodi:role="line"
+       id="tspan4360"
+       x="144.8983"
+       y="211.72034">01</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:11.25px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     x="78.076271"
+     y="129.42374"
+     id="text4362"
+     sodipodi:linespacing="125%"><tspan
+       sodipodi:role="line"
+       id="tspan4364"
+       x="78.076271"
+       y="129.42374">10</tspan></text>
+</svg>
