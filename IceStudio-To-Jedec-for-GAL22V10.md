@@ -46,15 +46,20 @@ dispositivo y así lo entiende por defecto "ispLever".
 
 ```
 
-Una vez llegados a este punto usando el software "ispLever" de lattice, se creará un proyecto nuevo donde le asignaremos el dispositivo a usar, en nuestro caso como es un dispositivo obsoleto habrá que marcar la opción de "Show Obsolete Devices" para poder encontrar nuestra GAL22V10D.
+Para instalar "ispLever Classic 2.0" se debe desintalar de la página oficial de lattice, debemos tener una cuenta creada y se debe solicitar una licencia que nos enviarán por correo para poder usar el software de lattice.
+
+![ispLever Lattice](./imagenes/IceToGal22V10/lattice.png)
+
+
+Una vez llegados a este punto usando el software "ispLever" de lattice, se creará un proyecto nuevo donde le asignaremos el dispositivo a usar, en nuestro caso como es un dispositivo obsoleto, habrá que marcar la opción de "Show Obsolete Devices" para poder encontrar nuestra GAL22V10D.
 
 ![IspLever Selecccionar dispositivo ](./imagenes/IceToGal22V10/Seleccion.png)
 
 A continuación indicaremos el fichero fuente del tipo verilog y pulsando sobre JEDEC File nos creará el fichero JEDEC que emplearemos para grabar la GAL22V10. Pulsando en "Chip Report", nos mostrará el esquema de como queda la asignación de los pines-señales del dispositivo elegido.
 
-![ispLever Chip](./imagenes/IceToGal22V10/ispLEVERDisplay7.png)
+![ispLever Chip](./imagenes/IceToGal22V10/IspLEVERDisplay7.png)
 
-Una vez obtenido nuestro fichero "jedec" necesario para la grabación de nuestra GAL, usaremos un grabador universal como el TL866 y el software que trae "MiniPro Programmer" para seleccionar el dispositivo y volcar el fichero jedec al dispositivo GAL obteniendo así un dispositivo que realizará las función programada en el fichero *.ice original.
+Una vez obtenido nuestro fichero "jedec" necesario para la grabación de nuestra GAL, usaremos un grabador universal como el TL866 (Grabador que tenía disponible) y el software que trae "MiniPro Programmer" para seleccionar el dispositivo y volcar el fichero jedec al dispositivo GAL obteniendo así un dispositivo que realizará las función programada en el fichero *.ice original.
 
 ![Programador TL866 ](./imagenes/IceToGal22V10/TL866jed.png)
 
