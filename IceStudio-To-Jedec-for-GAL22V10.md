@@ -37,9 +37,12 @@ Como detalle, observar que para definir a que pin se asigna una salida/entrada, 
 ```
 output [6:0] display; /*synthesis LOC="P20,P19,P18,P17,P16,P15,P14"*/
 
-Aquí a display[7] se le asigna el pin número 20 del dispositivo GAL22V10D, a display[6] se le asigna el pin P19 ...
+Aquí a display[7] se le asigna el pin número 20 del dispositivo GAL22V10D,  
+a display[6] se le asigna el pin P19 ...
 
-A la única entrada que tenemos "clk" en este caso no le asignamos ningún pin ya que la señal de reloj de la GAL22V10 solo puede ir por el pin 1 del dispositivo y así lo entiende por defecto "ispLever".
+A la única entrada que tenemos "clk" en este caso no le asignamos ningún pin  
+ya que la señal de reloj de la GAL22V10 solo puede ir por el pin 1 del  
+dispositivo y así lo entiende por defecto "ispLever".
 
 ```
 
