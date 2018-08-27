@@ -93,7 +93,7 @@ Visto esto, podemos resumir que podemos crear módulos propios desde el propio i
 
 Podemos obtener los ficheros de ejemplo en el siguiente link:
 
-[ejem00.v ejem00.ice](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Curso%20Verilog/Instanciando_Verilog/Ejem00)
+[ejem00.v ejem00.ice](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Instanciando_Verilog/Ejem00)
 
 
 
