@@ -55,7 +55,7 @@ Una vez obtenido nuestro fichero "jedec" necesario para la grabación de nuestra
 
 ![Programador TL866 ](./imagenes/IceToGal22V10/TL866jed.png)
 
-![TL866 GAL22V10D](./imagenes/IceToGAL22V10/TL866GAL.png)
+![TL866 GAL22V10D](./imagenes/IceToGal22V10/TL866GAL.png)
 
 Aquí podemos ver un video del resultado final ( en este caso la señal de reloj que necesita la GAL22V10 se la proporcionamos desde un pin de la IceStick ).
 
