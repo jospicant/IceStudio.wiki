@@ -5,7 +5,7 @@ El objetivo principal es poder mostrar como se podrían implementar pequeños ci
 
 Vamos a mostrar brevemente la estructura de una GAL22V10:  
 
-![GAL22V10](./imagenes/IceToGAL22V10/GAL22V10D.jpg)
+![GAL22V10](./imagenes/IceToGAL22V10/GAL22V10D.png)
 
 Nuestro dispositivo contiene 11 pines que sólo pueden ser usados como entrada, un pin 1 que puede ser configurado como entrada pero que en caso de usar lógica secuencial se debe respetar y ser el pin por el cual se introduce la señal de reloj que ataca los biestables D. Por otra parte, tiene otros 10 pines que pueden ser configurados como entrada/salida/salida biestable, todos estos pines de entrada/salida pueden usarse junto con los biestables y matriz AND de 132x44 para crear un circuito lógico combinacional/secuencial de tamaño pequeño pero que si se tuviese que implementar usando circuitos integrados tipo 74HC04...nos formarían un circuito de gran tamaño, incómodo de trabajar por ejemplo en una protoboard o sobre una pcb donde el tamaño sería considerable.
 
@@ -13,7 +13,7 @@ Para mostrar el caso de uso, vamos a realizar un pequeño ejemplo donde se usar�
 
 El ejemplo es el siguiente:
 
-![Ejem00.ice](./imagenes/IceToGAL22V10/IceDisplay.jpg)
+![Ejem00.ice](./imagenes/IceToGAL22V10/IceDisplay.png)
 
 Si observamos el ejemplo, podemos ver que para "cuenta"(contador) usamos un registro de 3 bits por lo que nos va a consumir 3 de los biestables disponibles y por otra parte hemos usado un registro de 7 bits ("display") para el display de siete segmentos por lo que consumiremos los otros 7 biestables de salida que nos quedan disponibles por lo que ya habremos consumido las 10 posibles de salida disponibles. Esto hay que tenerlo en cuenta a la hora de diseñar nuestro sistema ya que el dispositivo usado en el ejemplo es un tanto limitado.
 
@@ -30,7 +30,7 @@ Siguiendo las instrucciones de exportación anteriores y usando el siguiente doc
 
 podemos obtener un fichero Verilog como este:
 
-![Display7.v](./imagenes/IceToGAL22V10/VerilogDisplay7.jpg)
+![Display7.v](./imagenes/IceToGAL22V10/VerilogDisplay7.png)
 
 Como detalle, observar que para definir a que pin se asigna una salida/entrada, se debe usar como un comentario especial que "ispLever" entenderá más tarde y que debe estar puesto en la definición de las entradas/salidas del módulo creado de la forma:
 
@@ -45,21 +45,22 @@ A la única entrada que tenemos "clk" en este caso no le asignamos ningún pin y
 
 Una vez llegados a este punto usando el software "ispLever" de lattice, se creará un proyecto nuevo donde le asignaremos el dispositivo a usar, en nuestro caso como es un dispositivo obsoleto habrá que marcar la opción de "Show Obsolete Devices" para poder encontrar nuestra GAL22V10D.
 
-![IspLever Selecccionar dispositivo ](./imagenes/IceToGAL22V10/Seleccion.jpg)
+![IspLever Selecccionar dispositivo ](./imagenes/IceToGAL22V10/Seleccion.png)
 
 A continuación indicaremos el fichero fuente del tipo verilog y pulsando sobre JEDEC File nos creará el fichero JEDEC que emplearemos para grabar la GAL22V10. Pulsando en "Chip Report", nos mostrará el esquema de como queda la asignación de los pines-señales del dispositivo elegido.
 
-![ispLever Chip](./imagenes/IceToGAL22V10/ispLEVERDisplay7.jpg)
+![ispLever Chip](./imagenes/IceToGAL22V10/ispLEVERDisplay7.png)
 
 Una vez obtenido nuestro fichero "jedec" necesario para la grabación de nuestra GAL, usaremos un grabador universal como el TL866 y el software que trae "MiniPro Programmer" para seleccionar el dispositivo y volcar el fichero jedec al dispositivo GAL obteniendo así un dispositivo que realizará las función programada en el fichero *.ice original.
 
-![Programador TL866 ](./imagenes/IceToGAL22V10/TL866jed.jpg)
+![Programador TL866 ](./imagenes/IceToGAL22V10/TL866jed.png)
 
-![TL866 GAL22V10D](./imagenes/IceToGAL22V10/TL866GAL.jpg)
+![TL866 GAL22V10D](./imagenes/IceToGAL22V10/TL866GAL.png)
 
 Aquí podemos ver un video del resultado final ( en este caso la señal de reloj que necesita la GAL22V10 se la proporcionamos desde un pin de la IceStick ).
 
-![Video Ejemplo Display7 ](./imagenes/IceToGAL22V10/Display7.mp4)
+[Video Ejemplo Display7](./imagenes/IceToGAL22V10/Display7.mp4)
+
 
 
 
