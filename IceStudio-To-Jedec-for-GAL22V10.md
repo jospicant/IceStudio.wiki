@@ -49,7 +49,7 @@ Una vez llegados a este punto usando el software "ispLever" de lattice, se crear
 
 A continuación indicaremos el fichero fuente del tipo verilog y pulsando sobre JEDEC File nos creará el fichero JEDEC que emplearemos para grabar la GAL22V10. Pulsando en "Chip Report", nos mostrará el esquema de como queda la asignación de los pines-señales del dispositivo elegido.
 
-![ispLever Chip](./imagenes/IceToGAL22V10/ispLEVERDisplay7.png)
+![ispLever Chip](./imagenes/IceToGal22V10/ispLEVERDisplay7.png)
 
 Una vez obtenido nuestro fichero "jedec" necesario para la grabación de nuestra GAL, usaremos un grabador universal como el TL866 y el software que trae "MiniPro Programmer" para seleccionar el dispositivo y volcar el fichero jedec al dispositivo GAL obteniendo así un dispositivo que realizará las función programada en el fichero *.ice original.
 
