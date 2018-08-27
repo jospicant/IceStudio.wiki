@@ -91,8 +91,8 @@ Mostramos un ejemplo de dicho módulo:
 
 Podemos encontrar los diferentes módulos realizados para IceStudio en:  
 
-[Modulos Maths](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Math/Math%20Modules)  
-[Ejemplos Maths](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Math/Math%20Examples)  
+[Modulos Maths](https://github.com/jospicant/IceStudio/tree/master/Ice40/Math/Math%20Modules)  
+[Ejemplos Maths](https://github.com/jospicant/IceStudio/tree/master/Ice40/Math/Math%20Examples)  
 
 
 
