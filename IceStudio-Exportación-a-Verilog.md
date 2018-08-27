@@ -14,7 +14,7 @@ El ejemplo es el siguiente:
 
 
 
-[Download Ejem00](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Curso%20Verilog/Export_To_Verilog/Ejem00)
+[Download Ejem00](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Export_To_Verilog/Ejem00)
 
 
 
@@ -49,7 +49,7 @@ Dado el siguiente ejemplo "Ejem01.ice" realizado en IceStudio:
 
 ![Ejem01.ice](./imagenes/Export_To_Verilog/Ejem01.jpg)
 
-[Download Ejem01](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Curso%20Verilog/Export_To_Verilog/Ejem01)
+[Download Ejem01](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Export_To_Verilog/Ejem01)
 
 
 Tras la exportación a Verilog tenemos el siguiente código Verilog:
