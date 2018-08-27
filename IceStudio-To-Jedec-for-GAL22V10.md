@@ -59,7 +59,7 @@ Una vez obtenido nuestro fichero "jedec" necesario para la grabación de nuestra
 
 Aquí podemos ver un video del resultado final ( en este caso la señal de reloj que necesita la GAL22V10 se la proporcionamos desde un pin de la IceStick ).
 
-![Video Ejemplo Display7 ](./imagenes/IceToGal22V10/Display7.mp4)
+[Video Ejemplo Display7](./imagenes/IceToGal22V10/Display7.mp4)
 
 
 
