@@ -57,7 +57,7 @@ obtendremos un fichero *.svg muy adecuado que puede ser visualizado con <b>Inskc
 [Inskcape](https://inkscape.org/es/)
 
 Aquí os podéis descargar los ficheros obtenidos del "Ejem01":  
-[Ejem01](https://github.com/jospicant/IceStudio/tree/master/IceStcik/Curso%20Verilog/Yosys/Ejem01)
+[Ejem01](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Yosys/Ejem01)
 
 En el manual de Yosys hay mucha más información al respecto para utilizar más opciones interesantes.
 
