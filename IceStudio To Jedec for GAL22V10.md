@@ -24,8 +24,45 @@ Podemos ver una explicación de como  hacer el proceso de exportación a Verilog
 
 [Cómo exportar a Verilog (*.ice --> *.v )](https://github.com/jospicant/IceStudio/wiki/IceStudio-Exportaci%C3%B3n-a-Verilog)
 
-Siguiendo las instrucciones de exportación anteriores y usando el siguiente documento donde se explica como usando el software "ispLever" de lattice;
-ver que el proceso de exportación es un tanto laborioso y si el proyecto crece mucho (un bloque formado por muchos sub-bloques) puede ser una tanto laborioso hacer el seguimiento de toda la estructura creada.
+Siguiendo las instrucciones de exportación anteriores y usando el siguiente documento donde se explica como usar el software "IspLever" de lattice;
+
+[Uso de ispLever](./doc/ispLever.pdf)
+
+podemos obtener un fichero Verilog como este:
+
+![Display7.v](./imagenes/IceToGAL22V10/VerilogDisplay7.jpg)
+
+Como detalle, observar que para definir a que pin se asigna una salida/entrada, se debe usar como un comentario especial que "ispLever" entenderá más tarde y que debe estar puesto en la definición de las entradas/salidas del módulo creado de la forma:
+
+```
+output [6:0] display; /*synthesis LOC="P20,P19,P18,P17,P16,P15,P14"*/
+
+Aquí a display[7] se le asigna el pin número 20 del dispositivo GAL22V10D, a display[6] se le asigna el pin P19 ...
+
+A la única entrada que tenemos "clk" en este caso no le asignamos ningún pin ya que la señal de reloj de la GAL22V10 solo puede ir por el pin 1 del dispositivo y así lo entiende por defecto "ispLever".
+
+```
+
+Una vez llegados a este punto usando el software "ispLever" de lattice, se creará un proyecto nuevo donde le asignaremos el dispositivo a usar, en nuestro caso como es un dispositivo obsoleto habrá que marcar la opción de "Show Obsolete Devices" para poder encontrar nuestra GAL22V10D.
+
+![IspLever Selecccionar dispositivo ](./imagenes/IceToGAL22V10/Seleccion.jpg)
+
+A continuación indicaremos el fichero fuente del tipo verilog y pulsando sobre JEDEC File nos creará el fichero JEDEC que emplearemos para grabar la GAL22V10. Pulsando en "Chip Report", nos mostrará el esquema de como queda la asignación de los pines-señales del dispositivo elegido.
+
+![ispLever Chip](./imagenes/IceToGAL22V10/ispLEVERDisplay7.jpg)
+
+Una vez obtenido nuestro fichero "jedec" necesario para la grabación de nuestra GAL, usaremos un grabador universal como el TL866 y el software que trae "MiniPro Programmer" para seleccionar el dispositivo y volcar el fichero jedec al dispositivo GAL obteniendo así un dispositivo que realizará las función programada en el fichero *.ice original.
+
+![Programador TL866 ](./imagenes/IceToGAL22V10/TL866jed.jpg)
+
+![TL866 GAL22V10D](./imagenes/IceToGAL22V10/TL866GAL.jpg)
+
+Aquí podemos ver un video del resultado final ( en este caso la señal de reloj que necesita la GAL22V10 se la proporcionamos desde un pin de la IceStick ).
+
+![Video Ejemplo Display7 ](./imagenes/IceToGAL22V10/Display7.mp4)
+
+
+
 
 
 
