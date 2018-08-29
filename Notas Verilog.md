@@ -191,8 +191,9 @@ Podemos descargar el ejemplo en el siguiente enlace:
 
 ## Generador de Tics Por eventos de flanco/Cambio
 
-Vamos a intentar presentar un circuito que a mi juicio puede ser muy interesante ya que nos permitirá lanzar unos "tics" ( un pulso de duración el periodo del reloj empleado) en función de que evento se produzca en la entrada del circuito.
-tendremos tres salidas:
+Vamos a intentar presentar un circuito que a mi juicio puede ser muy interesante ya que nos permitirá lanzar unos "tics" ( un pulso de duración el periodo del reloj empleado) en función de que evento se produzca en la entrada del circuito.  
+
+Tendremos tres salidas:
 
 T (toggle), R (Rinsing) y F(Falling) sobre las cuales apararecerá un "tic" en función de lo que pase en la entrada.
 Si en la entrada se produce un flanco de subida (Rinsing), aparecerá un "tic" en la salida R, si en la entrada se produce un flanco de bajada ( Falling ), aparecerá un "tic" en la salida F y siempre se haya un cambio de nivel, por que tanto cuando haya un flanco de subida como de bajada también nos aparecerá un "tic" en la salida T ( Toggle).
@@ -221,6 +222,10 @@ Un pequeño ejemplo de aplicación es el siguiente:
 
 En este pequeño ejemplo usamos la salida T (Toggle) sobre la cual se produce un "tic" cada vez que en entrada se produce una cambio de nivel ( sin especificar si es un flanco de subida o de bajada ), esta salida ataca a un biestable tipo T que cada vez que recibe un "tic" cambiará de nivel y cuya salida habilitará o no un contador de  5 bits. Por lo tanto, al pulsar el pulsador de la entrada "in" se iniciará la cuenta en el contador ( al detectar un cambio por flanco de subida) y se mantendrá contando hasta que se suelte el pulsador y detecte otro cambio de nivel que nos producirá la parada del contador.
 Este ejemplo podría valer para medir el ancho de un pulso introducido en la entrada "in".
+
+Podemos ver el Módulo y algún ejemplo realizado en :
+
+[Download Detector Flanco-Cambio](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Questions%20and%20doubts/11.DetectarFlancoCambio)
 
 
 
