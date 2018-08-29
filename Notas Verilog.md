@@ -189,6 +189,42 @@ Podemos descargar el ejemplo en el siguiente enlace:
 
 [Ejemplo RS](https://github.com/jospicant/IceStudio/tree/master/Ice40/Ejemplos/Biestable-Shift/SR_Flop_And_Counter.ice)
 
+## Generador de Tics Por eventos de flanco/Cambio
+
+Vamos a intentar presentar un circuito que a mi juicio puede ser muy interesante ya que nos permitirá lanzar unos "tics" ( un pulso de duración el periodo del reloj empleado) en función de que evento se produzca en la entrada del circuito.
+tendremos tres salidas:
+
+T (toggle), R (Rinsing) y F(Falling) sobre las cuales apararecerá un "tic" en función de lo que pase en la entrada.
+Si en la entrada se produce un flanco de subida (Rinsing), aparecerá un "tic" en la salida R, si en la entrada se produce un flanco de bajada ( Falling ), aparecerá un "tic" en la salida F y siempre se haya un cambio de nivel, por que tanto cuando haya un flanco de subida como de bajada también nos aparecerá un "tic" en la salida T ( Toggle).
+
+El circuito que realiza esta operación es el siguiente:
+
+![Detector Flanco-Cambio de nivel](./imagenes/NotasVerilog/DetectorFlancoCambio.png)
+
+El circuito se compone de un biestable D sobre el cual podemos captura el estado actual de la entrada "in" (en la puerta de entrada del biestable) y el estado anterior de la entrada "in" ( en la salida Q del biestable ). Con esos dos datos de valor actual y anterior de la entrada podemos realizando simples operaciones booleanas saber si se ha producido en la entrada un flanco de subida, uno de bajada o se ha detectado un cambio de nivel sin especificar si es flanco de subida o de bajada.
+
+¿Como lo hacemos?
+
+1. Si el valor actual y anterior son distintos, sabremos que se ha producido un cambio (sin especificar si ha habido un flanco de subida o de bajada) y se puede detectar realizando una simple OR entre el valor anterior y actual de la entrada.
+2. Si el valor Actual de la entrada es un 0 y el valor anterior era un 1, sabremos que se ha producido un flanco de bajada y se puede detectar haciendo una AND del valor negado de la entrada actual y el valor anterior.
+3. Si el valor Actual de la entrada es un 1 y el valor anterior era un 0, sabremos que se ha producido un flanco de subida y se puede detectar haciendo una AND del valor de entrada actual y el valor anterior negado.
+
+Con esto podemos tener un circuito con el cual se nos dispararán "tics" de aviso por un evento producido por flanco de subida de bajada o simplemente por notificación de cambio de nivel de una señal de entrada.
+
+Hemos creado un  módulo para este bloque intentando representar lo que el circuito hace creando un pequeño dibujo con inkscape, el módulo resultante sería:
+
+![Módulo Detector Flanco-Cambio de nivel](./imagenes/NotasVerilog/DetectorFlancoCambioInfo.png)
+
+Un pequeño ejemplo de aplicación es el siguiente:
+
+![Ejemplo Detección cambio de nivel ](./imagenes/NotasVerilog/EjemTicsFlancoCambio.png)
+
+En este pequeño ejemplo usamos la salida T (Toggle) sobre la cual se produce un "tic" cada vez que en entrada se produce una cambio de nivel ( sin especificar si es un flanco de subida o de bajada ), esta salida ataca a un biestable tipo T que cada vez que recibe un "tic" cambiará de nivel y cuya salida habilitará o no un contador de  5 bits. Por lo tanto, al pulsar el pulsador de la entrada "in" se iniciará la cuenta en el contador ( al detectar un cambio por flanco de subida) y se mantendrá contando hasta que se suelte el pulsador y detecte otro cambio de nivel que nos producirá la parada del contador.
+Este ejemplo podría valer para medir el ancho de un pulso introducido en la entrada "in".
+
+
+
+
 
 
 
