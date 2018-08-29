@@ -167,9 +167,9 @@ La síntesis realizada con "CASE" es un multipelxor trabajando en paralelo ( sin
 ![Sintesis Mux 4 a 1 Usando CASE ](./imagenes/NotasVerilog/mux4to1case.png)
 
 
-#Biestable RS para iniciar-parar eventos.
+## Biestable RS para iniciar-parar eventos.
 
-El biestable RS permite parar o iniciar eventos de una forma fácil, podemos activando la señal de Set o Reset ( bien por una activación continua o por un pulso ("tic") ) poner a 1 o 0 la salida del biestable de forma continua usando esto para habilitar/deshabilitar partes del sistema.
+El biestable RS permite, parar o iniciar eventos de una forma fácil, podemos activando la señal de Set o Reset ( bien por una activación continua o por un pulso ("tic") ) poner a 1 o 0 la salida del biestable de forma continua, usando esto, para habilitar/deshabilitar partes del sistema.
 
 El biestable RS vendrá definido como:
 
@@ -187,7 +187,7 @@ Mediante el uso de este circuito se puede parar o iniciar la cuenta de un contad
 
 Podemos descargar el ejemplo en el siguiente enlace:
 
-[Ejemplo RS]()(./Ejemplos/NotasVerilog/SR_Flop_And_Counter.ice)
+[Ejemplo RS](https://github.com/jospicant/IceStudio/tree/master/Ice40/Ejemplos/Biestable-Shift/SR_Flop_And_Counter.ice)
 
 
 
