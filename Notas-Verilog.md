@@ -257,6 +257,10 @@ Si hacemos un zoom en alguno de los flancos de bajada de la señal de entrada "i
 
 Ahora si podemos observar con claridad que en el flanco de bajada de la señal "in" se produce un "tic" tanto en la salida "Toggle" como en la salida "Falling" y además el "tic" tiene una duración de 1 periodo del reloj del sistema.
 
+Podemos ver un pequeño video sobre el último ejemplo realizado, donde podemos ver como cada vez que se habilita el contador, este corre 4 cuentas y para, luego vuelve a correr otras 4 cuentas y para, así sucesivamente.
+
+[Video](.Video/Video_Tic.mp4)
+
 Podemos ver el Módulo y algún ejemplo realizado en :
 
 [Download Detector Flanco-Cambio](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Questions%20and%20doubts/11.DetectarFlancoCambio)
