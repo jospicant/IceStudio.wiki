@@ -223,6 +223,40 @@ Un pequeño ejemplo de aplicación es el siguiente:
 En este pequeño ejemplo usamos la salida T (Toggle) sobre la cual se produce un "tic" cada vez que en entrada se produce una cambio de nivel ( sin especificar si es un flanco de subida o de bajada ), esta salida ataca a un biestable tipo T que cada vez que recibe un "tic" cambiará de nivel y cuya salida habilitará o no un contador de  5 bits. Por lo tanto, al pulsar el pulsador de la entrada "in" se iniciará la cuenta en el contador ( al detectar un cambio por flanco de subida) y se mantendrá contando hasta que se suelte el pulsador y detecte otro cambio de nivel que nos producirá la parada del contador.
 Este ejemplo podría valer para medir el ancho de un pulso introducido en la entrada "in".
 
+==Este ejemplo asume para su perfecto funcionamiento que la señal de "in" está sincronizada con el reloj del sistema.== En caso contrario la señal de entrada "in" debe sincronizarse con el reloj del sistema así como eliminar rebotes posibles (un pulsador mecanico por ejemplo).  
+
+Podemos ver otro ejemplo donde como entrada "in" se introduce una señal de reloj de periodo 1sg. Estudiaremos el funcionamiento del módulo generador de "tics" empleando el analizador digital de señales a 24MHz de "Saleae logic" de bajo coste empleando el software que trae de ¨PulseView". Podemos ver un ejemplo del uso del analizador en la wiki del maestro "Obijuan" en:  
+
+[Obijuan Analizador lógico Salease ](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA)
+
+El ejemplo sobre el cual vamos a estudiar el módulo creado es el siguiente:
+
+![Ejemplo Usando entrada sincronizida con el reloj del sistema ](./imagenes/Tics/InClkSinc/InClkSinc.png)
+
+Usando el analizador lógico obtenemos un diagrama como el siguiente:
+
+![Tics Obtenidos](./imagenes/Tics/InClkSinc/01.png)
+
+Podemos ver que hay una señal de reloj de sistema de 12Mhz "clk" y que en la entrada del módulo "in" aparece una señal de reloj de periodo 1sg.
+La señal de salida "Toggle"(T) generará un "tic" en cada cambio de nivel (se remarca con círculo rojo ), la salida "Rising"(R) generará un "tic· cada vez que la señal de entrada presente un flanco de subida ( Se remarca alguno de estos eventos con círculo verde)y la salida "Falling"(F) generará un "tic" cada vez que la señal de entrada presente un flanco de bajada (Se remarca alguno de ests eventos con un círculo en amarillo).
+
+Si hacemos un zoom sobre la señal de entrada vemos:
+
+![Zoom "in"](./imagenes/Tics/InClkSinc/02.png)
+
+Pero para apreciar mejor el "tic" necesaitamos ampliar aún más el zoom.  
+Si hacemos un zoom en alguno de los flancos de subida de la señal de entrada "in" podemos ver el siguiente diagrama:
+
+![Tic Flanco de Subida "in"](./imagenes/Tics/InClkSinc/03.png)
+
+Ahora si podemos observar con claridad que en el flanco de subida de la señal "in" se produce un "tic" tanto en la salida "Toggle" como en la salida "Rising" y además el "tic" tiene una duración de 1 periodo del reloj del sistema.
+
+Si hacemos un zoom en alguno de los flancos de bajada de la señal de entrada "in" podemos ver el siguiente diagrama:
+
+![Tic Flanco de bajada "in"](./imagenes/Tics/InClkSinc/04.png)
+
+Ahora si podemos observar con claridad que en el flanco de bajada de la señal "in" se produce un "tic" tanto en la salida "Toggle" como en la salida "Falling" y además el "tic" tiene una duración de 1 periodo del reloj del sistema.
+
 Podemos ver el Módulo y algún ejemplo realizado en :
 
 [Download Detector Flanco-Cambio](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Questions%20and%20doubts/11.DetectarFlancoCambio)
