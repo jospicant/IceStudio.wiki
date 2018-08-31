@@ -263,7 +263,7 @@ Podemos ver un pequeño video sobre el último ejemplo realizado, donde podemos 
 
 Podemos ver el Módulo y algún ejemplo realizado en :
 
-[Download Detector Flanco-Cambio](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Questions%20and%20doubts/11.DetectarFlancoCambio)
+[Detector Flanco-Cambio](https://github.com/jospicant/IceStudio/tree/master/Ice40/Curso%20Verilog/Questions%20and%20doubts/11.DetectarFlancoCambio)
 
 
 
